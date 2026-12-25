@@ -1,0 +1,24 @@
+# Antigravity 专属站点与灰度/调度
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN,antigravity.google.com
+DOMAIN,antigravity-pa.googleapis.com
+DOMAIN,antigravity.googleapis.com
+
+# Cloud Code / 核心推理后端
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,cloudaicompanion.googleapis.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,aida.googleapis.com
+
+# 更新服务
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+
+# 按需开启：登录与通用 API（默认注释）
+# DOMAIN,accounts.google.com
+# DOMAIN,oauth2.googleapis.com
+# DOMAIN,www.googleapis.com
+# DOMAIN,cloudresourcemanager.googleapis.com
+# DOMAIN,storage.googleapis.com
